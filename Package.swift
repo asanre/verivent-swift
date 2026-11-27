@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "VeriventKit",
-            url: "https://github.com/asanre/verivent/releases/download/v0.11.0/VeriventKit.xcframework.zip",
-            checksum: "596711231bd64b62977c588065af5b33e7dabe550b6c286e3cf4655e8b1b55de"
+            url: "https://github.com/asanre/verivent/releases/download/v0.12.0/VeriventKit.xcframework.zip",
+            checksum: "11d72646003cf3e5a0b7154162cab85a0e9e7a249b40c742e7f00f2e19045840"
         ),
         .target(name: "Verivent", dependencies: ["VeriventKit"]),
         // For UI test targets: only XCTest and URLSession, nothing of Verivent in the test runner.
